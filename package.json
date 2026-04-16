@@ -1,0 +1,18 @@
+{
+  "name": "formacao-ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run build:clean && tsc",
+    "build:clean": "rimraf dist",
+    "build:watch": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "rimraf": "^6.1.3",
+    "typescript": "^6.0.2"
+  }
+}
